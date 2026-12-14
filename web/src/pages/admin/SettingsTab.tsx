@@ -194,12 +194,12 @@ export default function SettingsTab(): React.ReactElement {
 
           <Card title="Kiosk Board Display" sub="Control what the plant TV / kiosk board shows">
             <div className="form-grid">
-              <Field label="Max cards to display (1–50)">
+              <Field label="Max cards to display (1–500)">
                 <input
                   className="input"
                   type="number"
                   min={1}
-                  max={50}
+                  max={500}
                   required
                   value={draft.boardDisplayLimit}
                   onChange={(e) => set('boardDisplayLimit', Number(e.target.value))}

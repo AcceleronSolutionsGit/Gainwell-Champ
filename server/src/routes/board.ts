@@ -54,7 +54,7 @@ function siteFilter(query: import('knex').Knex.QueryBuilder, site?: string): voi
 
 const boardFeedQuery = z.object({
   site: z.string().trim().optional(),
-  limit: z.coerce.number().int().min(1).max(50).default(20),
+  limit: z.coerce.number().int().min(1).max(500).default(100),
   token: z.string().optional(), // consumed by the gate above
 })
 

@@ -53,7 +53,7 @@ export const DEFAULT_SETTINGS: AppSettings = {
   flagLoopMinTotal: 3,
   weeklyDigestEnabled: true,
   digestAudience: 'all',
-  boardDisplayLimit: 20,
+  boardDisplayLimit: 100,
   boardDateFrom: null,
 }
 
